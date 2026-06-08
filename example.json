@@ -1,0 +1,13 @@
+{
+  "name": "json2env",
+  "desc": "JSON 配置转环境变量格式，一行命令搞定",
+  "problem": "部署时手动转换 JSON 到 .env 格式，每次都要复制粘贴改格式，容易出错",
+  "step1": "准备你的 config.json",
+  "cmd1": "cat config.json",
+  "step2": "执行转换",
+  "cmd2": "python3 json2env.py config.json > .env",
+  "step3": "检查生成的 .env 文件",
+  "cmd3": "cat .env",
+  "done": "你已经把 JSON 配置成功转成了环境变量格式",
+  "next": "把这条命令加到你的部署脚本里"
+}
